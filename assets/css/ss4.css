@@ -208,6 +208,21 @@ dialog p { flex: 1; font-size: 17px; }
 .take td:last-child { text-align: right; padding-right: 6px; width: 290px; }
 .take td p { color: #dccfe8; font-size: 18px; max-width: 34em; }
 .take .pbtn { background: #178047; min-width: 220px; }
+.over { margin: 70px 6px 0; padding: 32px 36px 36px; background: #2b1257; box-shadow: 0 -6px var(--soul), 0 6px var(--soul), -6px 0 var(--soul), 6px 0 var(--soul); }
+.over p { color: #fff; max-width: 44em; margin-top: 12px; }
+.over dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 44px; margin-top: 28px; }
+.over dt { font: 25.5px/1.1 var(--grave); color: var(--soul); }
+.over dd { margin: 8px 0 0; color: #dccfe8; }
+.over b { color: #fff; }
+.tip { margin-top: 90px; padding: 40px 0 0; border-top: 4px solid var(--line); display: grid; grid-template-columns: auto 1fr auto; gap: 24px 40px; align-items: center; }
+.tip p { margin-top: 10px; color: #dccfe8; max-width: 34em; }
+.tip .pbtn { min-width: 220px; }
+@media (max-width: 860px) {
+  .over { padding: 24px 20px 26px; }
+  .over dl { grid-template-columns: 1fr; }
+  .tip { grid-template-columns: auto 1fr; gap: 20px; }
+  .tip .pbtn { grid-column: 1 / -1; justify-self: start; }
+}
 .nerves { margin-top: 90px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px 80px; }
 .nerves p { margin: 12px 0 0; color: #dccfe8; }
 .nerves ol { counter-reset: n; margin-top: 18px; }

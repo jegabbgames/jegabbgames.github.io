@@ -33,6 +33,7 @@
 .after p { margin-top: 14px; font-size: 19px; color: #e6dcee; max-width: 38em; }
 .never { margin: 70px 0; padding: 30px 34px 34px; background: #4d0f2c; box-shadow: 0 -6px var(--blood), 0 6px var(--blood), -6px 0 var(--blood), 6px 0 var(--blood); }
 .never p { color: #fff; max-width: 44em; }
+.never p + p { margin-top: 12px; }
 dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 34px 60px; }
 dt { font: 25.5px/1.15 var(--grave); color: var(--bone); }
 dd { margin: 8px 0 0; color: #dccfe8; }
