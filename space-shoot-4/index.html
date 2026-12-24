@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space Shoot 4, free for Windows, Mac and iPhone</title>
+<meta name="description" content="Haunted ships fall on a graveyard and a slot machine decides what you just shot. Season 1, The Graveyard Shift. Free, plays offline. Windows, Mac and iPhone.">
+<link rel="canonical" href="https://jegabbgames.github.io/space-shoot-4/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jegabbgames">
+<meta property="og:title" content="Space Shoot 4">
+<meta property="og:description" content="Haunted ships fall on a graveyard and a slot machine decides what you just shot. Season 1, The Graveyard Shift. Free, plays offline. Windows, Mac and iPhone.">
+<meta property="og:url" content="https://jegabbgames.github.io/space-shoot-4/">
+<meta property="og:image" content="https://jegabbgames.github.io/assets/ss4/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Space Shoot 4 logo over a graveyard at night with the boss Numbskull and the hero Magus">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@jegabbgames">
+<meta name="theme-color" content="#0b0616">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/ss4.css">
+</head>
+<body>
+<a class="skip" href="#get">Skip to the downloads</a>
+<header class="bar">
+  <a class="home" href="../"><img src="../assets/studio/mark.svg" width="34" height="37" alt="">Jegabbgames</a>
+  <nav aria-label="Main"><a class="wide" href="#heroes">Heroes</a><a class="wide" href="#bosses">Bosses</a><a class="wide" href="#ways">Ways to play</a><a href="#get">Download</a></nav>
+</header>
+
+<main>
+<section class="top">
+  <div class="stage"><canvas id="scene" aria-hidden="true"></canvas><div class="said" id="said" aria-hidden="true"></div><noscript><i class="spr mag" style="--w:96;--h:96;--n:6;--t:10;background-image:url(../assets/ss4/spr/h-magus.webp)"></i></noscript></div>
+  <div class="txt">
+    <h1><img class="logo" src="../assets/ss4/logo.webp" width="1476" height="468" alt="Space Shoot 4"></h1>
+    <img class="rib" src="../assets/ss4/ribbon.webp" width="1104" height="168" alt="Season 1: The Graveyard Shift">
+    <p class="hook">Something keeps falling on the graveyard. You have a staff, a hood and a night shift. Shoot it first, find out what it was later.</p>
+    <ul class="gets">
+      <li data-os="windows"><a class="pbtn" href="https://github.com/jegabbgames/space-shoot-4/releases/latest/download/SpaceShoot4-Windows.exe">Windows<small>Download installer</small></a></li>
+      <li data-os="mac"><a class="pbtn" href="https://github.com/jegabbgames/space-shoot-4/releases/latest/download/SpaceShoot4-Mac.zip">Mac<small>Download .zip</small></a></li>
+      <li data-os="iphone"><a class="pbtn" href="iphone/">iPhone<small>Step by step guide</small></a></li>
+    </ul>
+    <p class="fine">Version <span data-version>1.4.1</span>. Free. Plays offline.</p>
+  </div>
+</section>
+
+<section class="reel no-toy">
+  <div class="wrap a">
+    <div>
+      <h2>Every ship is a slot machine</h2>
+      <p class="lead">They all flicker on the way down. Hit one and the reel slows, stops and tells you what it was. Mostly scrap. Sometimes a flying coffin worth 5,000 points. The two rarest drop coins, and coins buy heroes.</p>
+      <p class="lead">Keep hitting without a miss and the combo goes up to x5. Orbs fall out of some ships: a shield, slower time, a soul beam, a soul bomb.</p>
+    </div>
+    <div class="slot"><i class="spr" style="--w:72;--h:72;--n:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-288px * var(--k))"></i><output aria-live="polite">What is it?</output><button class="pbtn" type="button">Shoot it</button></div>
+  </div>
+  <ol class="ladder wrap">
+    <li style="--c:#c3c9d4;--i:0"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(0px * var(--k))"></i><b>Rust Bucket</b><span>Common<br>100 points</span></li>
+    <li style="--c:#58d66b;--i:1"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-72px * var(--k))"></i><b>Goth Moth</b><span>Uncommon<br>250 points</span></li>
+    <li style="--c:#74c2ff;--i:2"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-144px * var(--k))"></i><b>Boo Ray</b><span>Rare<br>600 points</span></li>
+    <li style="--c:#cb8cff;--i:3"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-216px * var(--k))"></i><b>Hex Machina</b><span>Epic<br>1,500 points</span></li>
+    <li style="--c:#ff9a2e;--i:4"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-288px * var(--k))"></i><b>Hearse Power</b><span>Legendary<br>5,000 points</span></li>
+    <li style="--c:#ff6f8e;--i:5"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-360px * var(--k))"></i><b>Battitude</b><span>Mythic<br>15,000 points</span></li>
+    <li style="--c:#ffe45c;--i:6"><i class="spr" style="--w:72;--h:72;--n:1;--t:7;background-image:url(../assets/ss4/spr/ships.webp);background-position-x:calc(-432px * var(--k))"></i><b>Gold Digger</b><span>Secret<br>50,000 points</span></li>
+  </ol>
+</section>
+
+<section class="eternal" data-live>
+  <i class="spr" style="--w:204;--h:156;--n:12;--d:.84s;background-image:url(../assets/ss4/spr/eternal.webp)"></i>
+  <h2 class="odds">1 in <i>1</i>,<i>0</i><i>0</i><i>0</i>,<i>0</i><i>0</i><i>0</i></h2>
+  <p class="lead">There is one rank above Secret. Its name is Evermore, it is Eternal, and any ship that falls could be it. It pays a million points and 50,000 coins. At one ship per second, day and night, you would wait about eleven and a half days on average. Bring snacks.</p>
+</section>
+
+<section class="crew" id="heroes" data-live>
+  <div class="wrap">
+    <h2>Thirteen people who should be asleep</h2>
+    <div class="card">
+      <i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:.78s;background-image:url(../assets/ss4/spr/h-nyra.webp)"></i>
+      <div aria-live="polite"><p class="rk"></p><p class="nm"></p><p class="ab"></p></div>
+    </div>
+  </div>
+  <div class="line"><ul class="wrap">
+    <li style="--c:#c3c9d4"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.78s;background-image:url(../assets/ss4/spr/h-magus.webp)"></i><div class="tx"><h3>Magus</h3><p class="rk">Common</p><p class="ab">No power. Was just out for a walk.</p></div></li>
+    <li style="--c:#c3c9d4"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.84s;background-image:url(../assets/ss4/spr/h-draco.webp)"></i><div class="tx"><h3>Draco</h3><p class="rk">Common</p><p class="ab">No power. Small, loud and on fire.</p></div></li>
+    <li style="--c:#58d66b"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.9s;background-image:url(../assets/ss4/spr/h-voskor.webp)"></i><div class="tx"><h3>Voskor</h3><p class="rk">Uncommon</p><p class="ab">No power, all style.</p></div></li>
+    <li style="--c:#74c2ff"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.8s;background-image:url(../assets/ss4/spr/h-corvus.webp)"></i><div class="tx"><h3>Corvus</h3><p class="rk">Rare</p><p class="ab">No patience. Shoots 50% faster.</p></div></li>
+    <li style="--c:#74c2ff"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.96s;background-image:url(../assets/ss4/spr/h-zombitron.webp)"></i><div class="tx"><h3>Zombitron</h3><p class="rk">Rare</p><p class="ab">Bad at dying. Gets up once with 2 hearts.</p></div></li>
+    <li style="--c:#cb8cff"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.86s;background-image:url(../assets/ss4/spr/h-nyra.webp)"></i><div class="tx"><h3>Nyra</h3><p class="rk">Epic</p><p class="ab">Hates summer. Ships fall 25% slower.</p></div></li>
+    <li style="--c:#cb8cff"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.78s;background-image:url(../assets/ss4/spr/h-khazuret.webp)"></i><div class="tx"><h3>Khazuret</h3><p class="rk">Epic</p><p class="ab">Always rounds up. 50% more points.</p></div></li>
+    <li style="--c:#ff9a2e"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.84s;background-image:url(../assets/ss4/spr/h-grimjack.webp)"></i><div class="tx"><h3>Grimjack</h3><p class="rk">Legendary</p><p class="ab">Never picks just one. 3 shots at once.</p></div></li>
+    <li style="--c:#ff9a2e"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.9s;background-image:url(../assets/ss4/spr/h-fang.webp)"></i><div class="tx"><h3>Fang</h3><p class="rk">Legendary</p><p class="ab">Good boy. Runs faster and hits bosses twice as hard.</p></div></li>
+    <li style="--c:#ff6f8e"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.8s;background-image:url(../assets/ss4/spr/h-vlad.webp)"></i><div class="tx"><h3>Vlad</h3><p class="rk">Mythic</p><p class="ab">Always thirsty. 10 hits heal 1 heart.</p></div></li>
+    <li style="--c:#ffe45c"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.96s;background-image:url(../assets/ss4/spr/h-midas.webp)"></i><div class="tx"><h3>Midas</h3><p class="rk">Secret</p><p class="ab">Greedy. Homing shots and double coins.</p></div></li>
+    <li style="--c:#8ff0ff"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.86s;background-image:url(../assets/ss4/spr/h-nova.webp)"></i><div class="tx"><h3>Nova</h3><p class="rk">Eternal</p><p class="ab">Overdoes it. 5 shots at once and triple coins.</p></div></li>
+    <li style="--c:#ff9fe4"><i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:0.78s;background-image:url(../assets/ss4/spr/h-ragnar.webp)"></i><div class="tx"><h3>Ragnar</h3><p class="rk">Chromatic, Season Road reward</p><p class="ab">No brakes. His axes fly through every ship.</p></div></li>
+  </ul></div>
+</section>
+
+<section class="bosses" id="bosses" data-live>
+  <div class="wrap">
+    <h2>Five bosses, about one a minute</h2>
+    <p class="lead">Beat one and the run moves on: graveyard, swamp, castle, and round again. The last hit plays in slow motion, because you earned it.</p>
+  </div>
+  <ul class="row5">
+    <li style="--c:#6dff8f"><img class="px" src="../assets/ss4/bg/menu.webp" width="480" height="225" alt="" loading="lazy"><i class="spr" style="--w:152;--h:123;--n:6;--d:0.72s;background-image:url(../assets/ss4/spr/b-numbskull.webp)"></i><div><small>The Graveyard</small><h3>Numbskull</h3><p>Candles on top, nothing inside. Do not tell him.</p></div></li>
+    <li style="--c:#5fd8d0"><img class="px" src="../assets/ss4/bg/swamp.webp" width="480" height="225" alt="" loading="lazy"><i class="spr" style="--w:152;--h:136;--n:6;--d:0.8s;background-image:url(../assets/ss4/spr/b-squidbeard.webp)"></i><div><small>The Swamp</small><h3>Squidbeard</h3><p>Went down with his ship. Came back up with it.</p></div></li>
+    <li style="--c:#ff7d9b"><img class="px" src="../assets/ss4/bg/castle.webp" width="480" height="225" alt="" loading="lazy"><i class="spr" style="--w:155;--h:136;--n:6;--d:0.76s;background-image:url(../assets/ss4/spr/b-harold.webp)"></i><div><small>The Castle</small><h3>Handsome Harold</h3><p>Four hands and not one of them is waving.</p></div></li>
+    <li style="--c:#ffcf3f"><img class="px" src="../assets/ss4/bg/night.webp" width="480" height="225" alt="" loading="lazy"><i class="spr" style="--w:156;--h:137;--n:6;--d:0.84s;background-image:url(../assets/ss4/spr/b-toller.webp)"></i><div><small>The Graveyard, again</small><h3>Old Toller</h3><p>A bell with a moustache and a grudge.</p></div></li>
+    <li style="--c:#ffa04a"><img class="px" src="../assets/ss4/bg/swamp.webp" width="480" height="225" alt="" loading="lazy"><i class="spr" style="--w:156;--h:136;--n:6;--d:0.78s;background-image:url(../assets/ss4/spr/b-webb.webp)"></i><div><small>The Swamp, again</small><h3>Grandma Webb</h3><p>She knits. You are the wool.</p></div></li>
+  </ul>
+</section>
+
+<section class="ways" id="ways" data-live>
+  <div class="wrap">
+    <h2>Ways to spend the night</h2>
+    <p class="lead">Play endless on Normal, Hard or Impossible: the more dangerous it gets, the luckier the reel. Or take the Adventure, 18 levels with a boss at the end of each world and up to three stars per level.</p>
+  </div>
+  <ol class="map">
+    <li class="w" style="background-image:url(../assets/ss4/bg/menu.webp)"><b>The Graveyard</b><ol><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>1</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>2</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>3</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>4</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>5</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(-96px * var(--k))"></i><span class="sr">6, boss</span></li></ol><i class="soil" style="background-image:url(../assets/ss4/spr/l-ground-menu.webp)"></i></li>
+    <li class="w" style="background-image:url(../assets/ss4/bg/swamp.webp)"><b>The Swamp</b><ol><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>7</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>8</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>9</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>10</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>11</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(-96px * var(--k))"></i><span class="sr">12, boss</span></li></ol><i class="soil" style="background-image:url(../assets/ss4/spr/l-w2-ground.webp)"></i></li>
+    <li class="w" style="background-image:url(../assets/ss4/bg/castle.webp)"><b>The Castle</b><ol><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>13</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>14</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>15</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>16</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(0px * var(--k))"></i><span>17</span></li><li><i class="spr" style="--w:48;--h:48;--n:1;--t:3;background-image:url(../assets/ss4/spr/node.webp);background-position-x:calc(-96px * var(--k))"></i><span class="sr">18, boss</span></li></ol><i class="soil" style="background-image:url(../assets/ss4/spr/l-w3-ground.webp)"></i></li>
+  </ol>
+  <div class="wrap two">
+    <div class="season">
+      <i class="spr" style="--w:96;--h:96;--n:6;--t:10;--d:.8s;background-image:url(../assets/ss4/spr/h-ragnar.webp)"></i>
+      <div><h3>The Season Road</h3><p>Fifty levels, paid in souls you collect while playing. Rewards all the way, and Ragnar waiting at number 50. Once he is yours, he stays yours, also after the season.</p></div>
+    </div>
+    <div class="one">
+      <p class="hearts" aria-hidden="true"><i class="spr" style="--w:24;--h:22;--n:1;--t:2;background-image:url(../assets/ss4/spr/heart.webp);background-position-x:calc(0px * var(--k))"></i><i class="spr" style="--w:24;--h:22;--n:1;--t:2;background-image:url(../assets/ss4/spr/heart.webp);background-position-x:calc(-24px * var(--k))"></i><i class="spr" style="--w:24;--h:22;--n:1;--t:2;background-image:url(../assets/ss4/spr/heart.webp);background-position-x:calc(-24px * var(--k))"></i><i class="spr" style="--w:24;--h:22;--n:1;--t:2;background-image:url(../assets/ss4/spr/heart.webp);background-position-x:calc(-24px * var(--k))"></i><i class="spr" style="--w:24;--h:22;--n:1;--t:2;background-image:url(../assets/ss4/spr/heart.webp);background-position-x:calc(-24px * var(--k))"></i></p>
+      <h3>One Heart</h3><p>Hard speed, a single heart, no healing. It counts your attempts. It does not judge.</p>
+    </div>
+  </div>
+  <ul class="rota wrap">
+    <li><span><i class="spr" style="--w:58;--h:20;--n:1;--t:1;background-image:url(../assets/ss4/spr/lucky.webp);background-position-x:calc(0px * var(--k))"></i></span><b>Lucky match</b><p>One match in fifty pays double. Everything. You will know it when you see it.</p></li>
+    <li><span><i class="spr" style="--w:32;--h:32;--n:1;--t:1;background-image:url(../assets/ss4/spr/gift.webp);background-position-x:calc(0px * var(--k))"></i></span><b>Something daily</b><p>A gift every day and three missions with a chest at the end.</p></li>
+    <li><span><i class="spr" style="--w:32;--h:32;--n:1;--t:1;background-image:url(../assets/ss4/spr/trophy.webp);background-position-x:calc(0px * var(--k))"></i></span><b>Achievements</b><p>Thirteen of them, each pays coins once.</p></li>
+    <li><span><i class="spr" style="--w:137;--h:137;--n:1;--t:1;--k:1;margin:-14px 0;scale:.6;background-image:url(../assets/ss4/spr/l-moon.webp);background-position-x:calc(0px * var(--k))"></i></span><b>Odd nights</b><p>Blood Moon on Tuesday, Ghost Night on Thursday, Storm Night on Saturday. Each one doubles something.</p></li>
+    <li><span><i class="spr" style="--w:56;--h:50;--n:1;--t:1;--k:1;background-image:url(../assets/ss4/spr/skull.webp);background-position-x:calc(0px * var(--k))"></i></span><b>Secret codes</b><p>There is a golden ticket on the start screen. The codes for it turn up on <a href="https://x.com/jegabbgames">our X account</a>.</p></li>
+  </ul>
+</section>
+
+<section class="pics">
+  <div class="wrap">
+    <h2>Straight from the game</h2>
+    <ul>
+      <li><figure><a href="../assets/ss4/shots/01.jpg"><img src="../assets/ss4/shots/01.jpg" width="1067" height="600" alt="Start screen" loading="lazy"></a><figcaption>The front gate. Mind the crow.</figcaption></figure></li>
+      <li><figure><a href="../assets/ss4/shots/02.jpg"><img src="../assets/ss4/shots/02.jpg" width="1067" height="600" alt="Ghost Night fight: a Boo Ray worth 600 points and a x2 combo" loading="lazy"></a><figcaption>A Ghost Night, a x2 combo and a Rare worth 600.</figcaption></figure></li>
+      <li><figure><a href="../assets/ss4/shots/03.jpg"><img src="../assets/ss4/shots/03.jpg" width="1067" height="600" alt="Boss fight against Numbskull, a flaming horned skull" loading="lazy"></a><figcaption>Numbskull, being reasonable.</figcaption></figure></li>
+      <li><figure><a href="../assets/ss4/shots/04.jpg"><img src="../assets/ss4/shots/04.jpg" width="1067" height="600" alt="The Hero Shop with all heroes" loading="lazy"></a><figcaption>The Hero Shop. Coins only.</figcaption></figure></li>
+      <li><figure><a href="../assets/ss4/shots/05.jpg"><img src="../assets/ss4/shots/05.jpg" width="1067" height="600" alt="The Season Road, a path with 50 levels" loading="lazy"></a><figcaption>The Season Road. Fifty stops, one Viking.</figcaption></figure></li>
+      <li><figure><a href="../assets/ss4/shots/06.jpg"><img src="../assets/ss4/shots/06.jpg" width="1067" height="600" alt="The Adventure map with its levels" loading="lazy"></a><figcaption>The Adventure map. Eighteen levels, three worlds.</figcaption></figure></li>
+    </ul>
+  </div>
+  <dialog aria-label="Picture"><img src="data:," alt=""><div class="r"><p></p><button class="pbtn" type="button">Close</button></div></dialog>
+</section>
+
+<section class="take" id="get">
+  <div class="wrap">
+    <h2>Clock in</h2>
+    <p class="lead">Version <span data-version>1.4.1</span>. Free. Plays offline. Your progress is saved on the device you play on.</p>
+    <table>
+      <tbody>
+      <tr data-os="windows"><th scope="row">Windows<small data-size="windows">121 MB</small></th><td><p>An installer (.exe) for Windows 10 or 11, 64-bit. Run it, then start the game.</p></td><td><a class="pbtn" href="https://github.com/jegabbgames/space-shoot-4/releases/latest/download/SpaceShoot4-Windows.exe">Download</a></td></tr>
+      <tr data-os="mac"><th scope="row">Mac<small data-size="mac">131 MB</small></th><td><p>A .zip with the app inside, for macOS 13 or newer. Made for Intel Macs, runs on Apple chips through Rosetta.</p></td><td><a class="pbtn" href="https://github.com/jegabbgames/space-shoot-4/releases/latest/download/SpaceShoot4-Mac.zip">Download</a></td></tr>
+      <tr data-os="iphone"><th scope="row">iPhone<small data-size="iphone">30 MB</small></th><td><p>Installed from a Windows PC with a free tool called Elvane Port. The guide has a picture for every step.</p></td><td><a class="pbtn" href="iphone/">Open guide</a></td></tr>
+      </tbody>
+    </table>
+    <div class="nerves">
+      <div>
+        <h3>If Windows gets nervous</h3>
+        <p>We have not bought a signing certificate, so Windows does not know us yet and may say "Windows protected your PC".</p>
+        <ol><li>Click <b>More info</b>.</li><li>Click <b>Run anyway</b>.</li></ol>
+      </div>
+      <div>
+        <h3>If the Mac says no</h3>
+        <p>Same story. The first time, the Mac will refuse to open the app.</p>
+        <ol><li>Unzip the file, drag the app into <b>Applications</b> and double-click it. macOS says it could not check the app. Close that message.</li><li>Go to <b>System Settings</b>, then <b>Privacy &amp; Security</b>.</li><li>Scroll down, click <b>Open Anyway</b> next to Space Shoot 4 and confirm.</li></ol>
+        <p>Mac with an Apple chip? It may first ask to install Rosetta. Click <b>Install</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="end"><div class="wrap"><a class="home" href="../"><img src="../assets/studio/mark.svg" width="34" height="37" alt="">Jegabbgames</a><a href="../bounce-travel/">Bounce Travel</a><a href="../credits/">Credits</a><a href="https://x.com/jegabbgames">X</a><a href="https://github.com/jegabbgames">GitHub</a></div></footer>
+
+<script src="../site.js"></script>
+<script src="../assets/js/live.js"></script>
+<script src="../assets/js/scene.js"></script>
+<script src="../assets/js/ss4.js"></script>
+</body>
+</html>

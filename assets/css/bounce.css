@@ -1,0 +1,46 @@
+/* Bounce Travel: flat colour, navy blocks, big white type, faces everywhere */
+:root { --navy: #1a1427; --coral: #f36c4f; --green: #58b368; --focus: #1a1427; }
+html, body { background: var(--coral); color: #fff; }
+body { font-size: 20px; }
+.bar { background: var(--navy); position: static; --focus: #fff; }
+.b { display: inline-block; background: var(--navy); color: #fff; }
+.play { background: var(--coral) url("../bounce/faces.svg"); min-height: calc(100svh - 77px); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 50px clamp(40px, 8vw, 150px); align-items: center; padding: 60px max(var(--gut), calc((100vw - 1500px) / 2)) 0; overflow: clip; }
+.play .txt { padding-bottom: 60px; position: relative; }
+.play h1 { font: clamp(56px, 10.4vw, 176px)/1 var(--ribbon); }
+.play h1 span { display: block; width: fit-content; background: var(--navy); padding: 0.13em 0.2em 0.1em; }
+.play h1 span + span { margin: 14px 0 0 0.62em; }
+.play p { margin: 26px 0 0; padding: 18px 24px; max-width: 27em; background: var(--navy); }
+.go { display: inline-block; margin-top: 26px; padding: 24px 34px 22px; background: #fff; color: var(--navy); text-decoration: none; font: clamp(23px, 2.5vw, 38px)/1 var(--ribbon); box-shadow: 0 10px 0 var(--navy); transition: transform 0.12s, box-shadow 0.12s; }
+.go:hover { transform: translateY(5px); box-shadow: 0 5px 0 var(--navy); }
+.go:active { transform: translateY(10px); box-shadow: none; }
+.play figure { align-self: end; width: clamp(260px, 27vw, 420px); }
+.play figure img { width: 100%; border: solid var(--navy); border-width: 16px 16px 0; }
+.ball { position: absolute; right: 6%; top: 0; width: clamp(56px, 7vw, 104px); }
+.who { background: var(--green) url("../bounce/faces.svg"); padding: 90px max(var(--gut), calc((100vw - 1500px) / 2)) 100px; }
+.who h2, .how h2 { font: clamp(34px, 5vw, 76px)/1 var(--ribbon); }
+.who h2 { background: var(--navy); width: fit-content; padding: 0.2em 0.3em 0.17em; }
+.who > p { background: var(--navy); width: fit-content; max-width: 31em; padding: 18px 24px; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; height: 330px; margin-top: 20px; border-bottom: 16px solid var(--navy); align-items: end; }
+.three li { background: var(--navy); font: clamp(23px, 3.1vw, 48px)/1 var(--ribbon); padding: 0.75em 0.5em 0.7em; text-align: center; }
+.how { background: var(--navy); padding: 90px max(var(--gut), calc((100vw - 1500px) / 2)) 70px; --focus: #fff; }
+.how dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px 50px; margin: 40px 0 70px; }
+.how dt { font: 26px/1.1 var(--ribbon); color: #ff9c86; } .how dd { margin: 8px 0 0; }
+.how .end { display: flex; flex-wrap: wrap; gap: 12px 30px; border-top: 2px solid #3c3354; padding-top: 30px; font-size: 17px; }
+.how .end a { text-decoration: none; border-bottom: 2px solid transparent; } .how .end a:hover { border-color: #fff; } .how .end a:first-child { margin-right: auto; }
+.js .ball, .js .three li { animation-play-state: paused; }
+@media (prefers-reduced-motion: no-preference) {
+  .ball { animation: hop 0.62s cubic-bezier(0.2, 0.6, 0.35, 1) infinite alternate; }
+  .three li { animation: hop 0.62s cubic-bezier(0.2, 0.6, 0.35, 1) infinite alternate; --up: -130px; }
+  .three li:nth-child(2) { animation-duration: 0.36s; --up: -58px; }
+  .three li:nth-child(3) { animation-duration: 1.15s; --up: -200px; }
+  .js .live .ball, .js .live .three li { animation-play-state: running; }
+}
+@keyframes hop { from { transform: translateY(0); } to { transform: translateY(var(--up, -84px)); } }
+@media (max-width: 800px) {
+  body { font-size: 18px; }
+  .play { grid-template-columns: minmax(0, 1fr); padding-top: 50px; gap: 0; }
+  .play h1 { font-size: 16.5vw; } .play h1 span + span { margin-left: 0; }
+  .play figure { justify-self: center; width: min(300px, 80%); max-height: 420px; overflow: hidden; }
+  .ball { right: 0; top: 14.5vw; width: 15vw; --up: -40px; }
+  .three { gap: 10px; height: 260px; } .three li { font-size: 4.7vw; padding-inline: 0.2em; }
+}
